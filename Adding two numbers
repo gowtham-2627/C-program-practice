@@ -56,7 +56,7 @@ void main()
   
    product = a * b;
   
-  printf("diff = %d",product);
+  printf("product = %d",product);
 }
 
 Output:

@@ -66,5 +66,25 @@ ________________________________________________________________________________
 
 * Find Quotient
 
+// Program to divide two numbers
+#include <stdio.h>
+
+void main()
+{
+  int a,b,quotient;
+  
+  printf("Enter two numbers:");
+  scanf("%d%d",&a,&b);
+  
+   quotient = a / b;
+  
+  printf("quotient = %d",quotient);
+}
+
+Output:
+Enter two numbers: 20 5
+quotient = 4
+______________________________________________________________________________________________________________________________________________________________________________________________________________
+
 * Accept three numbers instead of two
 * Find average

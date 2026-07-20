@@ -63,4 +63,21 @@ void main()
 
 ________________________________________________________________________________________________________________________________________________________________________________________
 
-// Program to find simple intrest and compound intrest
+// Program to convert given seconds inro hours-minutes-seconds
+#include <stdio.h>
+
+void main()
+{
+    
+  int sec,min,hr;
+  
+   printf("Enter the second :");
+   scanf("%d",&sec);
+   min = sec*60;
+   hr = min*60;
+   printf("Given seconds in minutes is %d\n",min);
+   printf("Given seconds in hours is %d",hr);
+   
+}
+
+___________________________________________________________________________________________________________________________________________________________________________________________________

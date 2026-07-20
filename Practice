@@ -1,0 +1,14 @@
+// Program to add and subreact two numbers
+#include <stdio.h>
+
+void main()
+{
+  int a,b;
+  
+  printf("Enter two numbers");
+  scanf("%d%d%",&a,&b);
+  
+  printf("the sum is %d",a + b);
+  printf("the diff is %d",a - b);
+
+}

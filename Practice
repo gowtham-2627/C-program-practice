@@ -1,4 +1,4 @@
-// Program to add and subreact two numbers
+// Program to add and subract two numbers
 #include <stdio.h>
 
 void main()
@@ -12,3 +12,20 @@ void main()
   printf("the diff is %d",a - b);
 
 }
+_______________________________________________________________________________________________________________________________________________________________________
+
+//Program to multiple and divide two numbers in the form of eqn (6*2=12 6/3=2)
+#include <stdio.h>
+
+void main()
+{
+  int a,b;
+  
+  printf("Enter two numbers");
+  scanf("%d%d%",&a,&b);
+  
+  printf("%d*%d = %d\n",a,b,a*b);
+  printf("%d/%d = %d",a,b,a/b);
+  
+}
+________________________________________________________________________________________________________________________________________________________________________________

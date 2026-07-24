@@ -32,6 +32,7 @@ void main()
   add();
 }
 ____________________________________________________________________________________________________
+
 //Program for function with arguement and without returntype
 #include <stdio.h>
 
@@ -71,3 +72,66 @@ void main()
     add(a,b);
 }
 ______________________________________________________________________________________________
+// To find the greastest number
+#include <stdio.h>
+int large(int a,int b,int c){
+    if(a>=b&&a>=c)
+   return a;
+    else if(b>=a&&b>=c)
+    return b;
+    else
+    return c;
+}
+void main() {
+    int a,b,c;
+    printf("Enter any three numbers:");
+    scanf("%d%d%d",&a,&b,&c);
+    
+    printf("The largest of three numbers is:%d",large(a,b,c));
+    
+}
+______________________________________________________________________________________
+// To find three number equal or not
+#include <stdio.h>
+
+int equal(int a,int b,int c){
+    if(a==b&&a==c)
+   return 1;
+    else 
+    return 0;
+}
+int main() {
+    int a,b,c;
+    printf("Enter any three numbers:");
+    scanf("%d%d%d%",&a,&b,&c);
+    
+    if(equal(a,b,c)==1)
+    printf("Given numbers are equal");
+    else
+    
+     printf("Given numbers are not equal");
+    
+}  
+______________________________________________________________________________________________
+// To find the eligible to vote 
+#include<stdio.h>
+int elgi(int age){
+     if(age>=18){
+      return 1;
+   }
+   else{
+      return 0;
+   }
+
+}
+int main() {
+   int age;
+   printf("Enter your age:");
+   scanf("%d",&age);
+  if(elgi(age)==1)
+   printf("You are eligible to vote");
+   else
+   printf("You are not eligible to vote");
+  
+}
+__________________________________________________________________________________________
